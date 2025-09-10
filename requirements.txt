@@ -1,0 +1,13 @@
+streamlit
+firebase-admin
+langchain
+langchain-groq
+langchain-google-genai
+langchain-community
+python-dotenv
+faiss-cpu
+pypdf
+pillow
+speechrecognition
+google-generativeai
+protobuf
